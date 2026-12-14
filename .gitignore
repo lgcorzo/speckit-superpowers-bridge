@@ -132,3 +132,6 @@ pyvenv.cfg
 # .{agents,claude}/skills/speckit-superpowers-bridge/SKILL.md.
 .claude/skills/speckit-speckit-superpowers-bridge-*/
 .agents/skills/speckit-speckit-superpowers-bridge-*/
+.code-review-graph/
+graphify-out/
+*.log
